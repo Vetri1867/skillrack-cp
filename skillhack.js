@@ -2,10 +2,16 @@
 -----------------------------
 Paste into skillrack shortcut.
 -----------------------------
-Open console in your browser by pressing Ctrl+Shift+J in Chrome Windows.
-Or right click the webpage, select inspect element and then change to console tab.
-Paste the code you want into the quotes given in variable CODE and then paste the entire thing into 
-the console. And then press enter.
+1. open comet browser 
+2. open skillrack and login 
+3. enable assistant (comet assistant for codes)
+4. Open console in your browser by pressing Ctrl+Shift+J in Chrome WindowsOr right click the webpage, select inspect element 
+5. then change to console tab.
+6. Paste the code you want into the quotes given in variable CODE and then paste the entire thing into 
+   the console
+7. then press enter.
+8. then boom the code is pasted in ur skillrack page
+* some times the copied code may have error check this clearly*
 
 BUGS rn:
 - Long line causes a major code shitbreak, so try to avoid those.
